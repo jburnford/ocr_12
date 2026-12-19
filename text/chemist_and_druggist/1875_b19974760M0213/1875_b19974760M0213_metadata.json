@@ -1,0 +1,57 @@
+{
+  "file_name": "1875_b19974760M0213.pdf",
+  "num_pages": 4,
+  "total_token_count": 11059,
+  "total_chunks": 50,
+  "total_images": 0,
+  "pages": [
+    {
+      "page_num": 0,
+      "page_box": [
+        0,
+        0,
+        1616,
+        2200
+      ],
+      "token_count": 266,
+      "num_chunks": 6,
+      "num_images": 0
+    },
+    {
+      "page_num": 1,
+      "page_box": [
+        0,
+        0,
+        1591,
+        2200
+      ],
+      "token_count": 979,
+      "num_chunks": 8,
+      "num_images": 0
+    },
+    {
+      "page_num": 2,
+      "page_box": [
+        0,
+        0,
+        1634,
+        2200
+      ],
+      "token_count": 4739,
+      "num_chunks": 18,
+      "num_images": 0
+    },
+    {
+      "page_num": 3,
+      "page_box": [
+        0,
+        0,
+        1606,
+        2200
+      ],
+      "token_count": 5075,
+      "num_chunks": 18,
+      "num_images": 0
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+The OCR text in this repository carries the licence of the scan it was read from. Each volume's licence is in
+manifest/volumes.tsv, column `licence`.
+
+CC-BY-NC-3.0 (the Wellcome Library scans of The Chemist and Druggist)
+  Creative Commons Attribution-NonCommercial 3.0 Unported
+  https://creativecommons.org/licenses/by-nc/3.0/legalcode
+  Credit: Wellcome Library.
+
+CC0-1.0 (works printed before 1926 whose scans carry no licence)
+  Creative Commons CC0 1.0 Universal
+  https://creativecommons.org/publicdomain/zero/1.0/legalcode
+
+The manifests and scripts are dedicated to the public domain under CC0 1.0.
