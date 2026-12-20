@@ -1,0 +1,57 @@
+{
+  "file_name": "1879_therionews187910.pdf",
+  "num_pages": 4,
+  "total_token_count": 26812,
+  "total_chunks": 271,
+  "total_images": 0,
+  "pages": [
+    {
+      "page_num": 0,
+      "page_box": [
+        0,
+        0,
+        1551,
+        2248
+      ],
+      "token_count": 5973,
+      "num_chunks": 44,
+      "num_images": 0
+    },
+    {
+      "page_num": 1,
+      "page_box": [
+        0,
+        0,
+        1583,
+        2248
+      ],
+      "token_count": 6537,
+      "num_chunks": 63,
+      "num_images": 0
+    },
+    {
+      "page_num": 2,
+      "page_box": [
+        0,
+        0,
+        1557,
+        2248
+      ],
+      "token_count": 6355,
+      "num_chunks": 84,
+      "num_images": 0
+    },
+    {
+      "page_num": 3,
+      "page_box": [
+        0,
+        0,
+        1572,
+        2248
+      ],
+      "token_count": 7947,
+      "num_chunks": 80,
+      "num_images": 0
+    }
+  ]
+}

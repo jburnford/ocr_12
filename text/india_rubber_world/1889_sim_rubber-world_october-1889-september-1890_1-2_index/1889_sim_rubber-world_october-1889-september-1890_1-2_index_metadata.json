@@ -1,0 +1,69 @@
+{
+  "file_name": "1889_sim_rubber-world_october-1889-september-1890_1-2_index.pdf",
+  "num_pages": 5,
+  "total_token_count": 14139,
+  "total_chunks": 41,
+  "total_images": 0,
+  "pages": [
+    {
+      "page_num": 0,
+      "page_box": [
+        0,
+        0,
+        1582,
+        2093
+      ],
+      "token_count": 3617,
+      "num_chunks": 4,
+      "num_images": 0
+    },
+    {
+      "page_num": 1,
+      "page_box": [
+        0,
+        0,
+        1582,
+        2093
+      ],
+      "token_count": 4311,
+      "num_chunks": 3,
+      "num_images": 0
+    },
+    {
+      "page_num": 2,
+      "page_box": [
+        0,
+        0,
+        1582,
+        2093
+      ],
+      "token_count": 4093,
+      "num_chunks": 18,
+      "num_images": 0
+    },
+    {
+      "page_num": 3,
+      "page_box": [
+        0,
+        0,
+        1582,
+        2093
+      ],
+      "token_count": 2089,
+      "num_chunks": 16,
+      "num_images": 0
+    },
+    {
+      "page_num": 4,
+      "page_box": [
+        0,
+        0,
+        1582,
+        2093
+      ],
+      "token_count": 29,
+      "num_chunks": 0,
+      "num_images": 0
+    }
+  ]
+}

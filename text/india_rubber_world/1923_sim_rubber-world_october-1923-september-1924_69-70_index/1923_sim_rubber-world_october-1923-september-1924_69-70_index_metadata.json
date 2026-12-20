@@ -1,0 +1,117 @@
+{
+  "file_name": "1923_sim_rubber-world_october-1923-september-1924_69-70_index.pdf",
+  "num_pages": 9,
+  "total_token_count": 43887,
+  "total_chunks": 106,
+  "total_images": 0,
+  "pages": [
+    {
+      "page_num": 0,
+      "page_box": [
+        0,
+        0,
+        1536,
+        2108
+      ],
+      "token_count": 4076,
+      "num_chunks": 14,
+      "num_images": 0
+    },
+    {
+      "page_num": 1,
+      "page_box": [
+        0,
+        0,
+        1536,
+        2108
+      ],
+      "token_count": 6337,
+      "num_chunks": 7,
+      "num_images": 0
+    },
+    {
+      "page_num": 2,
+      "page_box": [
+        0,
+        0,
+        1536,
+        2108
+      ],
+      "token_count": 4675,
+      "num_chunks": 23,
+      "num_images": 0
+    },
+    {
+      "page_num": 3,
+      "page_box": [
+        0,
+        0,
+        1536,
+        2108
+      ],
+      "token_count": 5620,
+      "num_chunks": 8,
+      "num_images": 0
+    },
+    {
+      "page_num": 4,
+      "page_box": [
+        0,
+        0,
+        1536,
+        2108
+      ],
+      "token_count": 6247,
+      "num_chunks": 6,
+      "num_images": 0
+    },
+    {
+      "page_num": 5,
+      "page_box": [
+        0,
+        0,
+        1536,
+        2108
+      ],
+      "token_count": 5670,
+      "num_chunks": 19,
+      "num_images": 0
+    },
+    {
+      "page_num": 6,
+      "page_box": [
+        0,
+        0,
+        1536,
+        2108
+      ],
+      "token_count": 5187,
+      "num_chunks": 9,
+      "num_images": 0
+    },
+    {
+      "page_num": 7,
+      "page_box": [
+        0,
+        0,
+        1536,
+        2108
+      ],
+      "token_count": 5243,
+      "num_chunks": 7,
+      "num_images": 0
+    },
+    {
+      "page_num": 8,
+      "page_box": [
+        0,
+        0,
+        1536,
+        2108
+      ],
+      "token_count": 832,
+      "num_chunks": 13,
+      "num_images": 0
+    }
+  ]
+}

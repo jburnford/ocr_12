@@ -1,0 +1,117 @@
+{
+  "file_name": "1917_sim_rubber-world_october-1917-september-1918_55-56_index.pdf",
+  "num_pages": 9,
+  "total_token_count": 34776,
+  "total_chunks": 70,
+  "total_images": 0,
+  "pages": [
+    {
+      "page_num": 0,
+      "page_box": [
+        0,
+        0,
+        1561,
+        2152
+      ],
+      "token_count": 3418,
+      "num_chunks": 13,
+      "num_images": 0
+    },
+    {
+      "page_num": 1,
+      "page_box": [
+        0,
+        0,
+        1561,
+        2152
+      ],
+      "token_count": 3799,
+      "num_chunks": 5,
+      "num_images": 0
+    },
+    {
+      "page_num": 2,
+      "page_box": [
+        0,
+        0,
+        1561,
+        2152
+      ],
+      "token_count": 3881,
+      "num_chunks": 6,
+      "num_images": 0
+    },
+    {
+      "page_num": 3,
+      "page_box": [
+        0,
+        0,
+        1561,
+        2152
+      ],
+      "token_count": 4378,
+      "num_chunks": 17,
+      "num_images": 0
+    },
+    {
+      "page_num": 4,
+      "page_box": [
+        0,
+        0,
+        1561,
+        2152
+      ],
+      "token_count": 3767,
+      "num_chunks": 3,
+      "num_images": 0
+    },
+    {
+      "page_num": 5,
+      "page_box": [
+        0,
+        0,
+        1561,
+        2152
+      ],
+      "token_count": 4797,
+      "num_chunks": 8,
+      "num_images": 0
+    },
+    {
+      "page_num": 6,
+      "page_box": [
+        0,
+        0,
+        1561,
+        2152
+      ],
+      "token_count": 4770,
+      "num_chunks": 12,
+      "num_images": 0
+    },
+    {
+      "page_num": 7,
+      "page_box": [
+        0,
+        0,
+        1561,
+        2152
+      ],
+      "token_count": 5556,
+      "num_chunks": 5,
+      "num_images": 0
+    },
+    {
+      "page_num": 8,
+      "page_box": [
+        0,
+        0,
+        1561,
+        2152
+      ],
+      "token_count": 410,
+      "num_chunks": 1,
+      "num_images": 0
+    }
+  ]
+}

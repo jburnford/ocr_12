@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "Licences per volume are in manifest/volumes.tsv (CC BY-NC 3.0 for the Wellcome Library scans of The Chemist and Druggist, CC0 1.0 for the rest). Cite the printed works by date and page, and this repository at the commit you used."
 title: "OCR 12: periodicals and books cited in The Tropical Agriculturist"
 type: dataset
-version: "1.0.0"
+version: "1.1.0"
 authors:
   - family-names: Clifford
     given-names: Jim
@@ -15,5 +15,7 @@ keywords:
   - The Chemist and Druggist
   - pharmacy
   - drug trade
+  - India Rubber World
+  - Indian Forester
   - Tropical Agriculturist
   - colonial history
