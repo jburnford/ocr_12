@@ -1,7 +1,8 @@
 # ocr_12: raw OCR text
 
 Machine-read text (Chandra 2) of periodicals and books that *The Tropical Agriculturist* (Colombo, 1881–1945) cites,
-read from scans on the Internet Archive. Release 1.1.0 holds 2,135 volumes, 261,395 scan pages, printed 1871–1925:
+read from scans on the Internet Archive. Release 1.2.0 holds 2,926 volumes, 357,724 scan pages, printed 1871–1931:
+the 2,135 volumes of release 1.1.0,
 
 - ***The Chemist and Druggist*** (London), 1,917 weekly issues and volume indexes, 1871–1921, scanned by the
   Wellcome Library, plus two bound runs of its Australasian editions (1880–1883, 1886–1895) from the Royal Botanic
@@ -16,7 +17,7 @@ read from scans on the Internet Archive. Release 1.1.0 holds 2,135 volumes, 261,
 - *Journal of the Society of Arts*, 8 volumes, 1881–1914.
 - *The Rio News* (2 issues, 1879), *The Indian Tea Gazette* (1881) and *The Indian Agriculturist*, vol. XI (1886).
 
-**Read since 1.1.0** (on `main`, not yet in a release): 791 more volumes, 96,329 scan pages:
+and 791 volumes, 96,329 scan pages, added in 1.2.0:
 
 - *The Chemist and Druggist*, 540 more weekly issues, 1921–1931;
 - ***Bulletin of Miscellaneous Information*** (Royal Botanic Gardens, Kew), 215 numbers and appendices, 1887–1908;
@@ -42,8 +43,8 @@ files already published do not change.
 | Path | What |
 |---|---|
 | `manifest/volumes.tsv` | One row per volume: id, archive.org identifier, publication, title, volume and issue as archive.org gives it, date, pages, OCR settings and date, licence, the scan it was read from (`source_url`), and the path of its text |
-| `manifest/excluded.tsv` | Volumes read but not published here, with the reason (8 on `main`, see *Licences*) |
-| `manifest/known_faults.tsv` | Pages found faulty on review of the volumes read since 1.1.0: loops and invented text (see *OCR*) |
+| `manifest/excluded.tsv` | Volumes read but not published here, with the reason (8 in this release, see *Licences*) |
+| `manifest/known_faults.tsv` | Pages found faulty on review of the volumes added in 1.2.0: loops and invented text (see *OCR*) |
 | `text/<publication>/<id>/<id>.md.gz` | The whole volume as one gzipped Markdown file. Tables are HTML `<table>` elements |
 | `text/<publication>/<id>/<id>_metadata.json` | Chandra's page metadata (page size, token counts), `page_num` = scan page |
 | `scripts/build_cited.py` | Builds this tree (and ocr_13, ocr_14 and ocr_15) from the OCR output |
@@ -90,14 +91,12 @@ blank or near-blank pages it sometimes writes invented text. One example: scan p
 repeats an "APPENDIX" paragraph that is not in the issue. Check a passage against the scan (`source_url`) before you
 rely on it.
 
-The volumes read since 1.1.0 were also checked page by page for runaway repetition and for text that is not on the
+The volumes added in 1.2.0 were also checked page by page for runaway repetition and for text that is not on the
 page. 17 faulty pages are listed in `manifest/known_faults.tsv`; their text is kept as the model wrote it, so do not
 use it. One volume is held back: the Kew Bulletin's library catalogue of 1899 (Additional Series III), whose faint
 scan led the model to invent text on many pages.
 
 ## Licences
-
-Counts are for `main`.
 
 - **CC BY-NC 3.0** (2,455 volumes, the Wellcome Library scans of *The Chemist and Druggist*): the scans are licensed
   [CC BY-NC 3.0](https://creativecommons.org/licenses/by-nc/3.0/) on the Internet Archive, so the OCR text carries the
@@ -118,12 +117,12 @@ issue and it will be removed.
 
 ## Releases
 
+- **1.2.0** (December 2026): 2,926 volumes, 357,724 scan pages. Adds the 791 volumes listed above; the 2,135
+  volumes of 1.1.0 are unchanged. Works printed 1926–1930 come in as the US public-domain date has moved to 1930.
+  Faulty pages of the new volumes are listed in `manifest/known_faults.tsv`.
 - **1.1.0** (December 2026): 2,135 volumes, 261,395 scan pages. Carries *The Chemist and Druggist* on to 1921 and adds
   the other titles above; the 687 volumes of 1.0.0 are unchanged.
 - **1.0.0** (December 2026): 687 volumes, 67,640 scan pages.
-- **Unreleased** (the `main` branch): volumes are added here as they are read, before the next release fixes them
-  under a DOI. Now 2,926 volumes, 357,724 scan pages: 1.1.0 plus the 791 volumes listed above. Cite a release, or
-  this repository at the commit you used.
 
 ## Contact
 
