@@ -1,0 +1,81 @@
+{
+  "file_name": "1895_kew-bulletin_1895_contents.pdf",
+  "num_pages": 6,
+  "total_token_count": 5672,
+  "total_chunks": 27,
+  "total_images": 2,
+  "pages": [
+    {
+      "page_num": 0,
+      "page_box": [
+        0,
+        0,
+        2048,
+        3072
+      ],
+      "token_count": 406,
+      "num_chunks": 8,
+      "num_images": 1
+    },
+    {
+      "page_num": 1,
+      "page_box": [
+        0,
+        0,
+        1133,
+        1900
+      ],
+      "token_count": 704,
+      "num_chunks": 10,
+      "num_images": 1
+    },
+    {
+      "page_num": 2,
+      "page_box": [
+        0,
+        0,
+        1144,
+        1894
+      ],
+      "token_count": 159,
+      "num_chunks": 2,
+      "num_images": 0
+    },
+    {
+      "page_num": 3,
+      "page_box": [
+        0,
+        0,
+        1144,
+        1894
+      ],
+      "token_count": 2281,
+      "num_chunks": 3,
+      "num_images": 0
+    },
+    {
+      "page_num": 4,
+      "page_box": [
+        0,
+        0,
+        1163,
+        1922
+      ],
+      "token_count": 1171,
+      "num_chunks": 2,
+      "num_images": 0
+    },
+    {
+      "page_num": 5,
+      "page_box": [
+        0,
+        0,
+        2048,
+        3072
+      ],
+      "token_count": 951,
+      "num_chunks": 2,
+      "num_images": 0
+    }
+  ]
+}

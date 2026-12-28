@@ -1,0 +1,81 @@
+{
+  "file_name": "1903_kew-bulletin_1903_contents.pdf",
+  "num_pages": 6,
+  "total_token_count": 2654,
+  "total_chunks": 26,
+  "total_images": 4,
+  "pages": [
+    {
+      "page_num": 0,
+      "page_box": [
+        0,
+        0,
+        2048,
+        3072
+      ],
+      "token_count": 313,
+      "num_chunks": 6,
+      "num_images": 1
+    },
+    {
+      "page_num": 1,
+      "page_box": [
+        0,
+        0,
+        1085,
+        1859
+      ],
+      "token_count": 570,
+      "num_chunks": 11,
+      "num_images": 1
+    },
+    {
+      "page_num": 2,
+      "page_box": [
+        0,
+        0,
+        1101,
+        1882
+      ],
+      "token_count": 213,
+      "num_chunks": 3,
+      "num_images": 1
+    },
+    {
+      "page_num": 3,
+      "page_box": [
+        0,
+        0,
+        1078,
+        1859
+      ],
+      "token_count": 919,
+      "num_chunks": 3,
+      "num_images": 0
+    },
+    {
+      "page_num": 4,
+      "page_box": [
+        0,
+        0,
+        1088,
+        1880
+      ],
+      "token_count": 421,
+      "num_chunks": 2,
+      "num_images": 0
+    },
+    {
+      "page_num": 5,
+      "page_box": [
+        0,
+        0,
+        2048,
+        3072
+      ],
+      "token_count": 218,
+      "num_chunks": 1,
+      "num_images": 1
+    }
+  ]
+}

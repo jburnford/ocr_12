@@ -16,8 +16,19 @@ read from scans on the Internet Archive. Release 1.1.0 holds 2,135 volumes, 261,
 - *Journal of the Society of Arts*, 8 volumes, 1881–1914.
 - *The Rio News* (2 issues, 1879), *The Indian Tea Gazette* (1881) and *The Indian Agriculturist*, vol. XI (1886).
 
-*The Economist* and *Nature*, also cited in the *Tropical Agriculturist* and read in the same run, have their own
-repositories: [ocr_13](https://github.com/jburnford/ocr_13) and [ocr_14](https://github.com/jburnford/ocr_14).
+**Read since 1.1.0** (on `main`, not yet in a release): 791 more volumes, 96,329 scan pages:
+
+- *The Chemist and Druggist*, 540 more weekly issues, 1921–1931;
+- ***Bulletin of Miscellaneous Information*** (Royal Botanic Gardens, Kew), 215 numbers and appendices, 1887–1908;
+- ***The Gardeners' Chronicle***, 12 half-year volumes, 1875–1881;
+- *The Queensland Agricultural Journal*, 4 volumes, 1897–1899;
+- *The Indian Agriculturist*, vol. VII (1882), and *Field, Cover, and Trap Shooting* (1874);
+- 18 volumes of 1926–1930 held back from 1.1.0 (*India Rubber World*, *Agricultural Gazette of New South Wales*,
+  *Indian Forester*), published now that works printed before 1931 are in the US public domain.
+
+*The Economist*, *Nature* and *The Board of Trade Journal*, also cited in the *Tropical Agriculturist* and read in the
+same run, have their own repositories: [ocr_13](https://github.com/jburnford/ocr_13),
+[ocr_14](https://github.com/jburnford/ocr_14) and [ocr_15](https://github.com/jburnford/ocr_15).
 
 This is raw OCR, uncorrected, as the model produced it. It is a data repository: research projects cite and display
 passages from these files. The landing page for all the OCR repositories is [jimclifford.ca/ocr](https://jimclifford.ca/ocr/).
@@ -31,10 +42,11 @@ files already published do not change.
 | Path | What |
 |---|---|
 | `manifest/volumes.tsv` | One row per volume: id, archive.org identifier, publication, title, volume and issue as archive.org gives it, date, pages, OCR settings and date, licence, the scan it was read from (`source_url`), and the path of its text |
-| `manifest/excluded.tsv` | Volumes read but not published here, with the reason (24 in this release, see *Licences*) |
+| `manifest/excluded.tsv` | Volumes read but not published here, with the reason (8 on `main`, see *Licences*) |
+| `manifest/known_faults.tsv` | Pages found faulty on review of the volumes read since 1.1.0: loops and invented text (see *OCR*) |
 | `text/<publication>/<id>/<id>.md.gz` | The whole volume as one gzipped Markdown file. Tables are HTML `<table>` elements |
 | `text/<publication>/<id>/<id>_metadata.json` | Chandra's page metadata (page size, token counts), `page_num` = scan page |
-| `scripts/build_cited.py` | Builds this tree (and ocr_13 and ocr_14) from the OCR output |
+| `scripts/build_cited.py` | Builds this tree (and ocr_13, ocr_14 and ocr_15) from the OCR output |
 | `scripts/fetch_ia_meta.py` | Fetches archive.org item metadata for scans that went straight to a cluster |
 | `scripts/build_ocr12.py` | The script that built release 1.0.0 |
 
@@ -68,7 +80,8 @@ with the scan page (from the page marker) and the line range in the unzipped fil
 ## OCR
 
 Chandra 2 (`datalab-to/chandra-ocr-2`) served by vLLM, December 2026, on Alliance Canada GPU clusters (Narval,
-Rorqual, Trillium; `ocr_config` in the manifest is the same for all):
+Rorqual, Trillium) and the University of Saskatchewan's Plato cluster; `ocr_config` in the manifest is the same for
+all:
 `chandra --include-headers-footers --paginate_output --max-output-tokens 16000 --no-images --no-html`, vLLM
 `--max-model-len 40000`. Every volume was checked before release: one page marker per scan page and no empty output.
 
@@ -77,19 +90,28 @@ blank or near-blank pages it sometimes writes invented text. One example: scan p
 repeats an "APPENDIX" paragraph that is not in the issue. Check a passage against the scan (`source_url`) before you
 rely on it.
 
+The volumes read since 1.1.0 were also checked page by page for runaway repetition and for text that is not on the
+page. 17 faulty pages are listed in `manifest/known_faults.tsv`; their text is kept as the model wrote it, so do not
+use it. One volume is held back: the Kew Bulletin's library catalogue of 1899 (Additional Series III), whose faint
+scan led the model to invent text on many pages.
+
 ## Licences
 
-- **CC BY-NC 3.0** (1,915 volumes, the Wellcome Library scans of *The Chemist and Druggist*): the scans are licensed
+Counts are for `main`.
+
+- **CC BY-NC 3.0** (2,455 volumes, the Wellcome Library scans of *The Chemist and Druggist*): the scans are licensed
   [CC BY-NC 3.0](https://creativecommons.org/licenses/by-nc/3.0/) on the Internet Archive, so the OCR text carries the
   same licence. Credit: Wellcome Library. A few of these items lack the licence field on archive.org; they are part
   of the same Wellcome series and are treated the same.
-- **CC0 1.0** (220 volumes): works printed before 1926 whose scans carry no licence, or are marked public domain
+- **CC0 1.0** (471 volumes): works printed before 1931 whose scans carry no licence, or are marked public domain
   (the Biodiversity Heritage Library's wording), or "copyright not evaluated" (one *Journal of the Society of Arts*
   volume, 1892). The OCR text is dedicated to the public domain under
   [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
-- **Not published** (24 volumes, listed in `manifest/excluded.tsv`): printed after 1925 with no licence on the scan
-  (*India Rubber World* 1926–1929, *Agricultural Gazette of New South Wales* 1926–1942, *Indian Forester* 1930, 1938,
-  1939).
+- **Not published** (8 volumes, listed in `manifest/excluded.tsv`): six printed after 1930 with no licence on the
+  scan (*Agricultural Gazette of New South Wales* 1931–1942, *Indian Forester* 1938, 1939); one *Queensland
+  Agricultural Journal* volume whose scan carries CC BY-NC-SA 4.0 and a Biodiversity Heritage Library permissions
+  note, not yet checked; and the Kew library catalogue of 1899 (see *OCR*). Works printed in 1931 come in from
+  January 2027, as the US public-domain date moves.
 
 Each volume's licence is in `manifest/volumes.tsv`, column `licence`. If you hold rights in any work here, open an
 issue and it will be removed.
@@ -99,6 +121,9 @@ issue and it will be removed.
 - **1.1.0** (December 2026): 2,135 volumes, 261,395 scan pages. Carries *The Chemist and Druggist* on to 1921 and adds
   the other titles above; the 687 volumes of 1.0.0 are unchanged.
 - **1.0.0** (December 2026): 687 volumes, 67,640 scan pages.
+- **Unreleased** (the `main` branch): volumes are added here as they are read, before the next release fixes them
+  under a DOI. Now 2,926 volumes, 357,724 scan pages: 1.1.0 plus the 791 volumes listed above. Cite a release, or
+  this repository at the commit you used.
 
 ## Contact
 

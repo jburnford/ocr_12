@@ -1,0 +1,153 @@
+{
+  "file_name": "1900_kew-bulletin_1900_appendix-4.pdf",
+  "num_pages": 12,
+  "total_token_count": 15415,
+  "total_chunks": 222,
+  "total_images": 1,
+  "pages": [
+    {
+      "page_num": 0,
+      "page_box": [
+        0,
+        0,
+        2048,
+        3072
+      ],
+      "token_count": 793,
+      "num_chunks": 19,
+      "num_images": 0
+    },
+    {
+      "page_num": 1,
+      "page_box": [
+        0,
+        0,
+        1052,
+        1875
+      ],
+      "token_count": 1200,
+      "num_chunks": 12,
+      "num_images": 0
+    },
+    {
+      "page_num": 2,
+      "page_box": [
+        0,
+        0,
+        1082,
+        1877
+      ],
+      "token_count": 1195,
+      "num_chunks": 17,
+      "num_images": 0
+    },
+    {
+      "page_num": 3,
+      "page_box": [
+        0,
+        0,
+        1067,
+        1867
+      ],
+      "token_count": 1534,
+      "num_chunks": 35,
+      "num_images": 0
+    },
+    {
+      "page_num": 4,
+      "page_box": [
+        0,
+        0,
+        1087,
+        1903
+      ],
+      "token_count": 1994,
+      "num_chunks": 2,
+      "num_images": 0
+    },
+    {
+      "page_num": 5,
+      "page_box": [
+        0,
+        0,
+        1065,
+        1867
+      ],
+      "token_count": 2090,
+      "num_chunks": 19,
+      "num_images": 0
+    },
+    {
+      "page_num": 6,
+      "page_box": [
+        0,
+        0,
+        1087,
+        1903
+      ],
+      "token_count": 1751,
+      "num_chunks": 38,
+      "num_images": 0
+    },
+    {
+      "page_num": 7,
+      "page_box": [
+        0,
+        0,
+        1067,
+        1865
+      ],
+      "token_count": 1471,
+      "num_chunks": 28,
+      "num_images": 0
+    },
+    {
+      "page_num": 8,
+      "page_box": [
+        0,
+        0,
+        1087,
+        1903
+      ],
+      "token_count": 1725,
+      "num_chunks": 21,
+      "num_images": 0
+    },
+    {
+      "page_num": 9,
+      "page_box": [
+        0,
+        0,
+        1071,
+        1866
+      ],
+      "token_count": 1393,
+      "num_chunks": 28,
+      "num_images": 0
+    },
+    {
+      "page_num": 10,
+      "page_box": [
+        0,
+        0,
+        1078,
+        1899
+      ],
+      "token_count": 73,
+      "num_chunks": 2,
+      "num_images": 0
+    },
+    {
+      "page_num": 11,
+      "page_box": [
+        0,
+        0,
+        2048,
+        3072
+      ],
+      "token_count": 196,
+      "num_chunks": 1,
+      "num_images": 1
+    }
+  ]
+}

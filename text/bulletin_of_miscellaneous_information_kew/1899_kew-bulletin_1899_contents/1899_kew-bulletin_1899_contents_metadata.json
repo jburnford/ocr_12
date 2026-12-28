@@ -1,0 +1,105 @@
+{
+  "file_name": "1899_kew-bulletin_1899_contents.pdf",
+  "num_pages": 8,
+  "total_token_count": 8183,
+  "total_chunks": 39,
+  "total_images": 5,
+  "pages": [
+    {
+      "page_num": 0,
+      "page_box": [
+        0,
+        0,
+        2048,
+        3072
+      ],
+      "token_count": 381,
+      "num_chunks": 8,
+      "num_images": 1
+    },
+    {
+      "page_num": 1,
+      "page_box": [
+        0,
+        0,
+        1057,
+        1880
+      ],
+      "token_count": 604,
+      "num_chunks": 10,
+      "num_images": 1
+    },
+    {
+      "page_num": 2,
+      "page_box": [
+        0,
+        0,
+        1088,
+        1906
+      ],
+      "token_count": 225,
+      "num_chunks": 6,
+      "num_images": 0
+    },
+    {
+      "page_num": 3,
+      "page_box": [
+        0,
+        0,
+        1074,
+        1878
+      ],
+      "token_count": 1862,
+      "num_chunks": 4,
+      "num_images": 0
+    },
+    {
+      "page_num": 4,
+      "page_box": [
+        0,
+        0,
+        1090,
+        1913
+      ],
+      "token_count": 4069,
+      "num_chunks": 3,
+      "num_images": 0
+    },
+    {
+      "page_num": 5,
+      "page_box": [
+        0,
+        0,
+        1073,
+        1880
+      ],
+      "token_count": 226,
+      "num_chunks": 3,
+      "num_images": 1
+    },
+    {
+      "page_num": 6,
+      "page_box": [
+        0,
+        0,
+        1151,
+        1942
+      ],
+      "token_count": 601,
+      "num_chunks": 3,
+      "num_images": 1
+    },
+    {
+      "page_num": 7,
+      "page_box": [
+        0,
+        0,
+        2048,
+        3072
+      ],
+      "token_count": 215,
+      "num_chunks": 2,
+      "num_images": 1
+    }
+  ]
+}

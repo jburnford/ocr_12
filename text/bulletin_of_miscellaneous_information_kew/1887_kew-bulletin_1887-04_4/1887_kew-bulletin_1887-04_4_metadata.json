@@ -1,0 +1,129 @@
+{
+  "file_name": "1887_kew-bulletin_1887-04_4.pdf",
+  "num_pages": 10,
+  "total_token_count": 9558,
+  "total_chunks": 94,
+  "total_images": 2,
+  "pages": [
+    {
+      "page_num": 0,
+      "page_box": [
+        0,
+        0,
+        2048,
+        3072
+      ],
+      "token_count": 537,
+      "num_chunks": 11,
+      "num_images": 0
+    },
+    {
+      "page_num": 1,
+      "page_box": [
+        0,
+        0,
+        1075,
+        1884
+      ],
+      "token_count": 902,
+      "num_chunks": 16,
+      "num_images": 0
+    },
+    {
+      "page_num": 2,
+      "page_box": [
+        0,
+        0,
+        1137,
+        1909
+      ],
+      "token_count": 1038,
+      "num_chunks": 5,
+      "num_images": 0
+    },
+    {
+      "page_num": 3,
+      "page_box": [
+        0,
+        0,
+        1097,
+        1877
+      ],
+      "token_count": 1326,
+      "num_chunks": 9,
+      "num_images": 0
+    },
+    {
+      "page_num": 4,
+      "page_box": [
+        0,
+        0,
+        1179,
+        1908
+      ],
+      "token_count": 247,
+      "num_chunks": 4,
+      "num_images": 1
+    },
+    {
+      "page_num": 5,
+      "page_box": [
+        0,
+        0,
+        1116,
+        1875
+      ],
+      "token_count": 1247,
+      "num_chunks": 12,
+      "num_images": 0
+    },
+    {
+      "page_num": 6,
+      "page_box": [
+        0,
+        0,
+        1159,
+        1901
+      ],
+      "token_count": 1409,
+      "num_chunks": 12,
+      "num_images": 0
+    },
+    {
+      "page_num": 7,
+      "page_box": [
+        0,
+        0,
+        1113,
+        1873
+      ],
+      "token_count": 1095,
+      "num_chunks": 7,
+      "num_images": 0
+    },
+    {
+      "page_num": 8,
+      "page_box": [
+        0,
+        0,
+        1157,
+        1901
+      ],
+      "token_count": 986,
+      "num_chunks": 9,
+      "num_images": 0
+    },
+    {
+      "page_num": 9,
+      "page_box": [
+        0,
+        0,
+        2048,
+        3072
+      ],
+      "token_count": 771,
+      "num_chunks": 9,
+      "num_images": 1
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "file_name": "1906_kew-bulletin_1906_contents.pdf",
+  "num_pages": 6,
+  "total_token_count": 6903,
+  "total_chunks": 33,
+  "total_images": 4,
+  "pages": [
+    {
+      "page_num": 0,
+      "page_box": [
+        0,
+        0,
+        2048,
+        3072
+      ],
+      "token_count": 363,
+      "num_chunks": 7,
+      "num_images": 1
+    },
+    {
+      "page_num": 1,
+      "page_box": [
+        0,
+        0,
+        1109,
+        1811
+      ],
+      "token_count": 585,
+      "num_chunks": 10,
+      "num_images": 1
+    },
+    {
+      "page_num": 2,
+      "page_box": [
+        0,
+        0,
+        1103,
+        1835
+      ],
+      "token_count": 331,
+      "num_chunks": 8,
+      "num_images": 1
+    },
+    {
+      "page_num": 3,
+      "page_box": [
+        0,
+        0,
+        1120,
+        1813
+      ],
+      "token_count": 2025,
+      "num_chunks": 4,
+      "num_images": 0
+    },
+    {
+      "page_num": 4,
+      "page_box": [
+        0,
+        0,
+        1085,
+        1842
+      ],
+      "token_count": 2852,
+      "num_chunks": 2,
+      "num_images": 0
+    },
+    {
+      "page_num": 5,
+      "page_box": [
+        0,
+        0,
+        2048,
+        3072
+      ],
+      "token_count": 747,
+      "num_chunks": 2,
+      "num_images": 1
+    }
+  ]
+}

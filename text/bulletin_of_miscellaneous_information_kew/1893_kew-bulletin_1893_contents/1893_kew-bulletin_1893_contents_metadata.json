@@ -1,0 +1,81 @@
+{
+  "file_name": "1893_kew-bulletin_1893_contents.pdf",
+  "num_pages": 6,
+  "total_token_count": 5993,
+  "total_chunks": 36,
+  "total_images": 2,
+  "pages": [
+    {
+      "page_num": 0,
+      "page_box": [
+        0,
+        0,
+        2048,
+        3072
+      ],
+      "token_count": 611,
+      "num_chunks": 14,
+      "num_images": 1
+    },
+    {
+      "page_num": 1,
+      "page_box": [
+        0,
+        0,
+        1150,
+        1904
+      ],
+      "token_count": 697,
+      "num_chunks": 10,
+      "num_images": 1
+    },
+    {
+      "page_num": 2,
+      "page_box": [
+        0,
+        0,
+        1165,
+        1940
+      ],
+      "token_count": 209,
+      "num_chunks": 5,
+      "num_images": 0
+    },
+    {
+      "page_num": 3,
+      "page_box": [
+        0,
+        0,
+        1130,
+        1912
+      ],
+      "token_count": 2635,
+      "num_chunks": 3,
+      "num_images": 0
+    },
+    {
+      "page_num": 4,
+      "page_box": [
+        0,
+        0,
+        1138,
+        1936
+      ],
+      "token_count": 1101,
+      "num_chunks": 2,
+      "num_images": 0
+    },
+    {
+      "page_num": 5,
+      "page_box": [
+        0,
+        0,
+        2048,
+        3072
+      ],
+      "token_count": 740,
+      "num_chunks": 2,
+      "num_images": 0
+    }
+  ]
+}
